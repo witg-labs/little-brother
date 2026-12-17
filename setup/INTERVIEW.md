@@ -10,6 +10,7 @@ The system builds itself around the user through an interview, not through blank
 - **Generate, then show.** After the interview, draft the memory files from the answers and show them to the person for approval before saving anything as standing fact.
 - **Nothing activates without a yes.** Suggested scheduled jobs, watches, and automations are offered one by one at the end, each its own decision.
 - **Corrections are permanent.** If the person corrects a fact at any point, record the correction exactly as worded and fix every file the old claim touched.
+- **Existing memory wins.** The first question, before all others, is whether the person already has memory files (for example from the Hard Memory template). If they do, those files are the source of truth: do not re-interview what they already record. Audit them against `rules/CORE_RULES.md`, interview only the gaps, and propose any missing layers (contract, linter, modules) one at a time for a yes or no.
 
 ## Depth 1: Express (about 10 questions, running the same day)
 

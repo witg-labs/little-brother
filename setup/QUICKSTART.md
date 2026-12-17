@@ -2,6 +2,16 @@
 
 You have cloned the repo. This page gets a working agent running on whichever platform you use. Every route below ends at the same place: the setup interview in `INTERVIEW.md`, run by the agent, one question at a time.
 
+## Already running the Hard Memory template?
+
+If you already use the [Hard Memory template](https://github.com/witg-labs/hard-memory-template) (the memory-and-rules substrate by the same author), do not start over. Little Brother is the operating system that runs on top of that substrate: your existing AGENTS, SOUL, USER, and MEMORY files stay exactly as they are, and you adopt only the layers you are missing.
+
+Tell your agent:
+
+> I already run the Hard Memory template. My existing memory files are the source of truth and are not to be rewritten. Audit them against Little Brother's CORE_RULES.md, tell me which layers I already have and which I am missing (setup interview, handoff contract, branch verifier, memory linter, modules), and propose adopting the missing ones, one at a time, for my yes or no.
+
+The usual outcome: your memory and rules carry over untouched, and you add the interview protocol for future changes, the linter for your commits, and whichever modules fit. If you are starting from zero, ignore this section; the interview below builds the memory from scratch, and the Hard Memory template remains available afterward as a deeper reference for registers, people files, and evidence standards.
+
 ## The universal first prompt
 
 Whatever the platform, the conversation starts with these words (attach or paste the files named in your platform's steps first):
