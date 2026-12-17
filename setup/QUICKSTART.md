@@ -40,6 +40,12 @@ If the agent starts asking rapid-fire questions, producing a summary instead of 
 2. Paste the universal first prompt and run the interview.
 3. Gemini's strength is the research lane: Drive, and NotebookLM for turning sources into briefings and media. Lean on it there. Its agent and scheduling features are thinner than the reference setup, so expect to drive delegation more manually.
 
+## Perplexity (Tier 1 in full, Tier 2 in part)
+
+1. Create a Project and add CORE_RULES.md, INTERVIEW.md, and the five templates as Project sources. Put a short pointer in the Project instructions: read CORE_RULES.md first, follow it, and run the interview one question at a time. The full rules live in the uploaded files, not pasted into the instructions.
+2. Paste the universal first prompt and run the interview in that Project. Perplexity Computer, on the tiers that offer it, can create and update the Project's files as the memory fills in.
+3. Know the limit before you rely on it: no local file tree, no git, no running the linter or verify scripts, and no scheduled background checks of your own design. The verification gate is a habit Perplexity follows there, not machinery it runs. Its strength is cited web research, so it works best as the research lane inside the system. The home base is still an agent that can read and write files and run tools.
+
 ## Grok (Tier 1)
 
 1. Start a chat and attach CORE_RULES.md, INTERVIEW.md, and the templates.

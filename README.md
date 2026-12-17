@@ -13,7 +13,7 @@ This is not a prompt or a chatbot persona. It is a working system, taken from a 
 ## Start here
 
 1. **Clone this repo** (or use it as a GitHub template) somewhere your AI agent can read and write files.
-2. **Open `setup/QUICKSTART.md`** and follow the short route for your platform (Claude, ChatGPT, Gemini, Grok, or a local model). It gives you the exact first message to paste.
+2. **Open `setup/QUICKSTART.md`** and follow the short route for your platform (Claude, ChatGPT, Gemini, Perplexity, Grok, or a local model). It gives you the exact first message to paste.
 3. **Answer the interview.** The agent asks one question at a time and builds your memory files from your answers. You approve every file before it counts. You are running the same day.
 
 That is the whole setup. Everything below is reference for when you want more.
@@ -50,7 +50,7 @@ The check is the part most setups skip. It is the part that makes the rest worth
 
 The files are plain Markdown, so no AI service owns this. What you get depends on your setup, stated plainly:
 
-- **Any good chat AI** (Claude, ChatGPT, Gemini, Grok) can run the interview and the memory. That alone is most of the value for most people: an agent that remembers you and works to your standards.
+- **Any good chat AI** (Claude, ChatGPT, Gemini, Perplexity, Grok) can run the interview and the memory. That alone is most of the value for most people: an agent that remembers you and works to your standards.
 - **An agent that can use tools** (read and write files, browse, run scripts, keep a schedule) unlocks the rest: builders, checking machinery, and background watches.
 
 You do **not** need a project, a business, or an idea to start. The starter interview assumes nothing but a life: your work, your people, what matters right now, and what to leave alone.
