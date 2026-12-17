@@ -58,7 +58,7 @@ The agent presents, in one sitting:
 
 1. The drafted memory files, for approval or correction.
 2. The suggested scheduled jobs, one tap each: accept, change, or decline.
-3. The available rule packs from `packs/`, offered one at a time by name and one-line description: genealogy, app builder, and any the person brings of their own (including an existing Hard Memory setup, whose files always stay the source of truth). Each accepted pack asks its own setup questions, then, and is recorded as installed in AGENTS.md.
+3. The available rule packs from `packs/`, offered one at a time by name and one-line description: genealogy, app builder, wordpress, and any the person brings of their own (including an existing Hard Memory setup, whose files always stay the source of truth). Each accepted pack asks its own setup questions, then, and is recorded as installed in AGENTS.md.
 4. A first-week checklist: the three highest-value things the system can take off the person's plate immediately.
 
 Then the interview closes. The system runs on what was recorded, and the person never has to answer the same question twice.
