@@ -39,6 +39,7 @@ The gate is the part most setups skip, and it is the part that makes the rest tr
 - `modules/` — optional thinking frameworks that load only when their domain is in play (a rationalist decision lens, a wealth and execution lens). The load-on-demand pattern is itself the token rule, expressed as architecture.
 - `handoff/` — the brief template and the completion contract every delegated job carries: push to origin, receipts checked, evidence or it did not happen.
 - `tools/verify_branch.sh` — the auditor's script: origin check, full file list, line-ending scan, forbidden-pattern search, dependency detection.
+- `tools/memory_lint.py` — the memory checker: enforces the MEMORY.md size budget, scans every text file for credential-shaped values (keys, tokens, private keys, card and ID numbers), and warns on actionable entries that carry no source or date. Run `python3 tools/memory_lint.py memory` before committing a filled memory, and `python3 tools/memory_lint.py --self-test` to prove the checker itself works: its fixtures include a planted secret and an over-budget file, both of which it must catch.
 - `setup/INTERVIEW.md` — the setup protocol. Your agent interviews you (one open question at a time, three depths) and builds your files from your answers. You never face a blank form.
 - `examples/` — a fictional person's filled files, so you can see the target depth before you start. Delete it when you begin.
 
