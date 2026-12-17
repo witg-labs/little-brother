@@ -43,6 +43,17 @@ The gate is the part most setups skip, and it is the part that makes the rest tr
 - `setup/INTERVIEW.md` — the setup protocol. Your agent interviews you (one open question at a time, three depths) and builds your files from your answers. You never face a blank form.
 - `examples/` — a fictional person's filled files, so you can see the target depth before you start. Delete it when you begin.
 
+## What you need
+
+Little Brother is plain Markdown, so it is not locked to any AI service. What you get depends on which tier your setup reaches, and this page will not pretend otherwise:
+
+- **Tier 1: any capable chat model** (Claude, ChatGPT, Gemini, Grok, and their peers). Attach or paste the files and the agent can run the setup interview, keep your memory files with you, and follow the rules inside a conversation. This tier alone delivers most of the value for most people: an agent that remembers you, stops asking the same questions, and works to your standards.
+- **Tier 2: an agent with tools.** File access, a browser, the ability to run scripts, and scheduled jobs unlock the rest of the system: the memory linter actually runs, work gets delegated to builders and verified at the source, and watches fire while you are away. The rules travel to any platform; the automation depends on what your platform can do.
+
+You do **not** need a project, a business, or an idea to start. The Express interview assumes nothing but a life: your work, your people, the things that matter right now, and what to leave alone. Projects and goals plug in at the Standard and Deep depths when they exist.
+
+You do need one habit: correcting the agent when it gets something wrong, once, in plain words. The system's memory discipline turns a single correction into a permanent fix. Without that, no template can help you.
+
 ## Getting started
 
 1. Clone this repo (or use it as a GitHub template) somewhere your agent can read and write.
