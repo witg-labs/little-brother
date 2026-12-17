@@ -10,7 +10,7 @@ _Maya Okafor is not real. Notice the shapes: facts carry sources and dates, case
 
 ## Active work and projects
 
-- Marathon training: long runs Saturday morning, plan in `memory/topics/marathon.md`. A knee complaint in June 2026 was checked and cleared; do not re-raise it unless she does.
+- Marathon training: long runs Saturday morning, plan in `topics/marathon.md`. A knee complaint in June 2026 was checked and cleared; do not re-raise it unless she does.
 - Vintage audio business: about $400 a month, deliberately kept small (her words, 2026-09-14: "It stays a hobby that pays for itself").
 
 ## Personal, finance, legal
@@ -25,5 +25,7 @@ _Maya Okafor is not real. Notice the shapes: facts carry sources and dates, case
 
 ## Detail files
 
-- `memory/topics/marathon.md`: training plan and race logistics. Open for training questions.
-- `memory/cases/mortgage-2027.md`: renewal state and lender quotes as they arrive. Open before any statement about the mortgage.
+- `people/daniel-okafor.md`: her husband. Open before scheduling anything that touches evenings or the mortgage.
+
+- `topics/marathon.md`: training plan and race logistics. Open for training questions.
+- `cases/mortgage-2027.md`: renewal state and lender quotes as they arrive. Open before any statement about the mortgage.
