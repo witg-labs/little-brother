@@ -42,6 +42,11 @@ The gate is the part most setups skip, and it is the part that makes the rest tr
 - `tools/memory_lint.py` — the memory checker: enforces the MEMORY.md size budget, scans every text file for credential-shaped values (keys, tokens, private keys, card and ID numbers), and warns on actionable entries that carry no source or date. Run `python3 tools/memory_lint.py memory` before committing a filled memory, and `python3 tools/memory_lint.py --self-test` to prove the checker itself works: its fixtures include a planted secret and an over-budget file, both of which it must catch.
 - `setup/INTERVIEW.md` — the setup protocol. Your agent interviews you (one open question at a time, three depths) and builds your files from your answers. You never face a blank form.
 - `examples/` — a fictional person's filled files, so you can see the target depth before you start. Delete it when you begin.
+- `skills/` — reusable workflows in SKILL.md format (inbox triage, meeting follow-up, scheduling, weekly sweep, record verification), scanned fresh whenever a task matches.
+- `protocols/` — the nightly review (the self-improvement loop) and the forget protocol (complete removal on the user's order, verified by a re-search).
+- `packs/` — optional domain rule packs installed by an explicit yes at setup: genealogy, app builder, wordpress, vercel, cloudflare.
+- `connectors/` — how services get wired in: least access, credentials in the secure store only, a health check before any task depends on one.
+- `setup/JOBS_CATALOG.md` — proven scheduled jobs with frugal cadences, and `memory/REGISTERS.md` and `memory/PROACTIVITY.md` for structured recall files and the user's proactivity settings.
 
 ## What you need
 
