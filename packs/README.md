@@ -21,3 +21,5 @@ One folder, one `PACK.md`, no code required. A good pack states: who it is for, 
 | `genealogy/` | Family history and archive research | Primary records over compiled trees, image over index, no merge without a documented record, living people protected, conflicts shown rather than smoothed |
 | `app-builder/` | Building software with AI builders | The handoff contract and verification gate, the changelog standard, and the merge discipline from `modules/app-builders.md` |
 | `wordpress/` | Running a WordPress site with agent edits | Verify the served page (character level for rich content), purge caches with every write, child theme as the styling source of truth, plan limits checked before formats are promised, a pre-publish gate |
+| `vercel/` | Shipping web apps on Vercel | Failed preview blocks the merge, merged is not live until production shows the commit, deployment storage quota watched like a budget |
+| `cloudflare/` | DNS, edge, and R2 storage on Cloudflare | Tokens scoped to the job and revoked in the job, DNS changes planned with rollback and verified at public resolvers, storage moves verified by count and bytes |
