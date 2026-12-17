@@ -12,3 +12,6 @@ id_ed25519*
 .gnupg/
 # Your filled memory is your life. Keep the filled copy in a private repo.
 memory/filled/
+
+__pycache__/
+*.pyc

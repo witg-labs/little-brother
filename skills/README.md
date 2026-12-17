@@ -11,3 +11,7 @@ Skills differ from packs and modules: a pack sets standing rules for a domain, a
 | `scheduling/` | Finds times across calendars and timezones, proposes before booking |
 | `weekly-sweep/` | The once-a-week pass over open loops: silent when nothing needs the user |
 | `record-verification/` | Verifies a claim, record, or report against its source before it is repeated or filed |
+| `pr-state-verification/` | Reads a pull request's live state from the host before reporting it; every check run, not the rollup; merged is not live |
+| `record-provenance-gate/` | Proves a documentary record belongs to the intended person and its source is independent before anything is asserted, merged, or published |
+| `bulk-delete-gate/` | Classifies copies by folder context and builds a manifest before any bulk deletion; verifies from a fresh listing |
+| `gated-build-verification/` | Recomputes a delegated build's gates from the artifacts, audits the harness, and closes each gate with an explicit verdict |
