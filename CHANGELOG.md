@@ -2,6 +2,11 @@
 
 All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
 
+## [2026.12.17]
+
+### Added
+- Perplexity route in `setup/QUICKSTART.md`: Tier 1 in full, Tier 2 in part. A Project holds the core rules, the interview, and the templates as sources, with a short instructions pointer; Perplexity Computer can create and update the Project files. The limits are stated plainly: no local file tree, no git, no scripts or scheduled checks, so the verification gate is a habit there, not machinery, and Perplexity serves best as the research lane. Perplexity also added to the README platform lists. Verified: section read back from origin on main.
+
 ## [2026.12.16]
 
 ### Added
