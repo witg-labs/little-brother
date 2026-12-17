@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
+
+## [2026.12.16]
+
+### Added
+- Initial release: README with the pipeline, `rules/CORE_RULES.md` (verification, memory, token conservation, aggressive completion, zero speculation, safety net), the five memory file templates, the handoff template and completion contract, `tools/verify_branch.sh`, the setup interview protocol at three depths, the rationalist and wealth modules (off by default), and a two-file worked example. Verified: full tree read back from origin, 18 files.
+- `tools/memory_lint.py`: budget enforcement for MEMORY.md, credential-shape scanning with a Luhn check for card candidates, and fact-hygiene warnings. Verified by its own self-test (clean fixture passes; planted secret and over-budget fixtures caught; Luhn-invalid number ignored) and by clean runs against this repo's `memory/` and `examples/`.
+- Complete worked example: Maya gains IDENTITY, SOUL, and AGENTS files, a marathon topic file, a mortgage case file, and a people file, showing the system at working depth. Verified: 25 files on origin, linter clean.
+- `modules/app-builders.md`: changelog and release discipline for people building apps with AI builders, with format and versioning options. This file is its first application.
