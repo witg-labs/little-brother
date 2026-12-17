@@ -57,7 +57,7 @@ You do need one habit: correcting the agent when it gets something wrong, once, 
 ## Getting started
 
 1. Clone this repo (or use it as a GitHub template) somewhere your agent can read and write.
-2. Point your AI agent at the repo and say: "Run the setup interview in `setup/INTERVIEW.md`, Express depth."
+2. Open `setup/QUICKSTART.md` and follow your platform's route: it has the exact first prompt to paste, which starts the setup interview in `setup/INTERVIEW.md` at Express depth.
 3. Answer the questions. Approve the drafted files. Accept or decline the suggested scheduled jobs, one by one.
 4. Work. The system keeps itself current as your life changes, under the rules in `rules/CORE_RULES.md`.
 
