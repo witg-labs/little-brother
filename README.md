@@ -1,0 +1,62 @@
+# Little Brother: a personal AI operating system
+
+Little Brother is a template for running your life and work with a persistent AI agent: one that remembers you, delegates work to other AI builders, verifies everything before calling it done, and improves its own rules as it goes. Not a watcher over you. A sibling beside you: it learns how you work, carries what you should not have to carry, and checks its own work before it brings it to you.
+
+This is not a prompt. It is a working system, extracted from a live one that runs a software product, a research archive, a publication, and a household's paperwork for a one-person operation. The system ships with its discipline loaded and its owner's life at zero: the standards are at full strength, the personal content is yours to add.
+
+## The pipeline
+
+```
+You (Director)
+  Short directives. You set the standards. Final word on every call.
+        |
+The Agent (persistent, with memory)
+  Holds your life and rules in files, so nothing gets re-explained.
+  Plans the work, delegates it, tracks what is still open.
+        |
+Builders and tools (three lanes at once)
+  AI coding builders - research models - browser and your accounts
+        |
+The Verification Gate
+  Source checked before work is judged. Receipts read character for
+  character. Every check green. Output verified at the destination.
+  Nothing is "done" until it passes.
+        |
+Outputs
+  Your products, your projects, your publications, your admin.
+        |
+Scheduled loop underneath
+  Daily checks and watches, silent when there is nothing,
+  feeding results back to the agent.
+```
+
+The gate is the part most setups skip, and it is the part that makes the rest trustworthy.
+
+## What is in the repo
+
+- `memory/` — the five standing files (`AGENTS.md`, `SOUL.md`, `IDENTITY.md`, `USER.md`, `MEMORY.md`) as templates with the rules for filling them.
+- `rules/CORE_RULES.md` — the preloaded discipline: verification, memory, token conservation, aggressive completion, zero speculation, and the safety net.
+- `modules/` — optional thinking frameworks that load only when their domain is in play (a rationalist decision lens, a wealth and execution lens). The load-on-demand pattern is itself the token rule, expressed as architecture.
+- `handoff/` — the brief template and the completion contract every delegated job carries: push to origin, receipts checked, evidence or it did not happen.
+- `tools/verify_branch.sh` — the auditor's script: origin check, full file list, line-ending scan, forbidden-pattern search, dependency detection.
+- `setup/INTERVIEW.md` — the setup protocol. Your agent interviews you (one open question at a time, three depths) and builds your files from your answers. You never face a blank form.
+- `examples/` — a fictional person's filled files, so you can see the target depth before you start. Delete it when you begin.
+
+## Getting started
+
+1. Clone this repo (or use it as a GitHub template) somewhere your agent can read and write.
+2. Point your AI agent at the repo and say: "Run the setup interview in `setup/INTERVIEW.md`, Express depth."
+3. Answer the questions. Approve the drafted files. Accept or decline the suggested scheduled jobs, one by one.
+4. Work. The system keeps itself current as your life changes, under the rules in `rules/CORE_RULES.md`.
+
+## What never goes in a repo like this
+
+Your real memory files, once filled, are your life in text form. Keep the filled copy private. This template is the machine, emptied: publish the machine if you like, never the contents. No credentials, keys, account numbers, or private details of any person belong in any file here, filled or not. The secret scan in the core rules exists because this mistake is easy and permanent.
+
+## License
+
+MIT. Use it, adapt it, ship your own version. Credit appreciated, not required.
+
+## Credit
+
+Built and published by Written In The Genome, from a working system that runs daily. The method's companion piece, the memory layer on its own, lives in the WITG Hard Memory repo.

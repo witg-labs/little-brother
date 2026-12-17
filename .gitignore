@@ -1,0 +1,14 @@
+# Never commit secrets or filled personal files to a public copy of this repo.
+.env
+*.env
+*credentials*
+*secret*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.netrc
+.aws/
+.gnupg/
+# Your filled memory is your life. Keep the filled copy in a private repo.
+memory/filled/
