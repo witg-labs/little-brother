@@ -2,6 +2,11 @@
 
 All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
 
+## [2026.12.18]
+
+### Added
+- `protocols/HUMAN_IN_THE_LOOP.md`: two habits adopted after a comparison against OpenAI's ChatGPT Skydive (the product itself passed on, because live desktop control trades away the user's control): marked-screenshot guidance for steps the human performs themselves, and the three-line brief (Do / Leave alone / Done looks like) shown before substantial delegated runs. The comparison was redone against the real Skydive after an earlier pass had benchmarked the wrong product; the correction is recorded here rather than smoothed over.
+
 ## [2026.12.17]
 
 ### Added
