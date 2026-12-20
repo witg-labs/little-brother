@@ -2,6 +2,16 @@
 
 All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
 
+## [2026.12.20]
+
+
+### Added
+
+- `agents/`: the four role cards (orchestrator, builder, researcher, verifier) with an index. Each card states what the role takes in, what it hands back, what it answers to, the boundaries it works inside, and when it stops and asks. Roles are files, not code, so they run on any agent platform.
+- `examples/worked-example-terrain-pass.md`: a real job end to end (the ask, the brief, the build, verification from origin, the merge, the production read, and the collision that was re-filed instead of forced), from the author's projects hub.
+- `protocols/how-this-breaks.md`: the failure gallery. Six ways this kind of system breaks (built but never merged, the empty branch, the report that reads better than the work, the claim repeated until it feels true, assets that never arrive, absence read as downtime) and the gate that answers each.
+
+
 ## [2026.12.18]
 
 ### Added
