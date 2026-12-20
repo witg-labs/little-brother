@@ -51,3 +51,11 @@ Entries are numbered in the order they were recorded, and the numbers are never 
 **The cost:** wrong status reports, duplicate work filed on top of running work, and a reputation for crying wolf with your own system.
 
 **The gate:** absence is not proof. The honest word is "unknown," and the correct move is to ask for the status from the place that has it.
+
+## AFR-0007: The error body that became the file
+
+**What it looks like:** a fetch returns an error message instead of the file: a rate-limit notice, a 404 body, a login page. The pipeline never looks at what it fetched, so it edits and pushes the error text as if it were the document. Recorded 2026-12-20, when this registry's own first push overwrote the project README with an API rate-limit message.
+
+**The cost:** a public-facing file destroyed by its own tooling, plus the repair cycle, plus every reader who met the error instead of the project.
+
+**The gate:** sanity-check every fetched file before it is used or pushed: expected first line, expected markers, a size in the sane range. A fetch that fails its check stops the pipeline. It never flows through it.

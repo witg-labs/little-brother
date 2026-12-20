@@ -12,7 +12,7 @@ All notable changes to Little Brother are recorded here, the same day they verif
 - `protocols/how-this-breaks.md`: the failure gallery. Six ways this kind of system breaks (built but never merged, the empty branch, the report that reads better than the work, the claim repeated until it feels true, assets that never arrive, absence read as downtime) and the gate that answers each.
 
 
-- `registry/REGISTRY.md`: the Agent Failure Registry, seeded with six numbered failure modes (AFR-0001 to AFR-0006) recorded from real work, each with its cost and its gate. The registry grows by sightings.
+- `registry/REGISTRY.md`: the Agent Failure Registry, seeded with seven numbered failure modes (AFR-0001 to AFR-0007) recorded from real work, each with its cost and its gate. The registry grows by sightings.
 
 
 ## [2026.12.18]
