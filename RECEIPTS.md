@@ -98,5 +98,6 @@ Each entry has four parts:
   witg-labs/little-brother and witg-labs/hard-memory-template, their
   check runs, and tree listings of both repos' main branches after
   merging.
-- **Result:** Recorded in the two repos' changelogs for 2026-12-23,
-  with the merge commits named there.
+- **Result:** Merged in both repos: hard-memory-template PR #9,
+  merge commit `b012a09`; little-brother PR #1, merge commit
+  `d214968`. Both repos carry a changelog entry for 2026-12-23.
