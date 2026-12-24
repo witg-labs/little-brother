@@ -1,0 +1,31 @@
+# Little Brother validation: the repo's own memory lint, run on push and PR.
+# Same gate pattern as hard-memory-template's validate.yml, adapted to the
+# checks that exist in this repo (tools/memory_lint.py).
+
+name: Validate Little Brother
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gates:
+    name: Memory Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Memory lint self-test
+        run: python3 tools/memory_lint.py --self-test
+
+      - name: Memory lint (memory/)
+        run: python3 tools/memory_lint.py memory/
+
+      - name: Memory lint (examples/)
+        run: python3 tools/memory_lint.py examples/
