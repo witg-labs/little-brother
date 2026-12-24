@@ -11,12 +11,12 @@ _Maya Okafor is not real. Notice the shapes: facts carry sources and dates, case
 ## Active work and projects
 
 - Marathon training: long runs Saturday morning, plan in `topics/marathon.md`. A knee complaint in June 2026 was checked and cleared; do not re-raise it unless she does.
-- Vintage audio business: about $400 a month, deliberately kept small (her words, 2026-09-14: "It stays a hobby that pays for itself").
+- Vintage audio business: about $400 a month, deliberately kept small (L1, her words, 2026-09-14: "It stays a hobby that pays for itself").
 
 ## Personal, finance, legal
 
 - Mortgage renews March 2027; she wants a comparison started in January 2027, not before (decided 2026-11-02).
-- Car is a 2019 Subaru Outback, paid off 2026-08-19 (bank statement she supplied).
+- Car is a 2019 Subaru Outback, paid off 2026-08-19 (L3, bank statement she supplied, checked 2026-08-19).
 
 ## Holds: do not re-raise or recreate
 
