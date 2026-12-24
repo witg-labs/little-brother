@@ -2,6 +2,13 @@
 
 All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
 
+## [2026.12.23]
+
+### Added
+- `memory/EVIDENCE_LEVELS.md`: evidence levels for memory itself. Every stored fact is graded L0 Unverified, L1 Stated, L2 Corroborated, or L3 Verified, with promotion rules, demotion on conflict, and conflicts shown rather than smoothed. The scale is identical to the one in the Hard Memory template (`modules/evidence-levels/`). The `memory/MEMORY.md` template rules and the fictional worked example now carry levels.
+- `RECEIPTS.md`: a dated log of real verification runs from the author's system (Hard Memory template PRs #6, #7, and #8 of 2026-12-23, and the same tools installed in a private repo, described generically), each as claim, verification method, and result, plus how to keep your own receipts.
+- `TRUST_STACK.md`: the three gates named as one system: skill intake quarantine, the quarantined raw-to-wiki pipeline, and verification gates under version-pinned rules, each with what enters, what is checked, what passes, what is refused, and the file that implements it. README gains a short Trust Stack section.
+
 ## [2026.12.20]
 
 
