@@ -92,6 +92,16 @@ Keep it. Your existing files stay exactly as they are and remain the source of t
 
 Your filled memory files are your life in text form. Keep the filled copy **private**. This template is the machine, emptied: share the machine if you like, never the contents. No passwords, keys, account numbers, or private details of any person belong in these files, filled or not. The linter's secret scan exists because that mistake is easy to make and hard to undo.
 
+## Updating
+
+A clone is a snapshot: nothing reaches it after the day you make it, and this repository cannot notify you. To stay current:
+
+- **Watch this repository** and turn on release notifications. Releases are tagged here, and watching is the only way GitHub tells you one landed.
+- **Pull, then read the changelog.** Run `git pull` in your clone and read the top entry of `CHANGELOG.md` for what changed and whether anything you rely on moved.
+- **Cite the concept DOI.** [10.5281/zenodo.25650335](https://doi.org/10.5281/zenodo.25650335) always resolves to the newest archived version, so a citation never goes stale. Pin a version DOI instead when you need one exact release.
+
+Releases are calendar-versioned, and every release's notes say what it carries.
+
 ## License
 
 MIT. Use it, adapt it, ship your own version. Credit appreciated, not required.
