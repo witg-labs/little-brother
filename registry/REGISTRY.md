@@ -59,3 +59,11 @@ Entries are numbered in the order they were recorded, and the numbers are never 
 **The cost:** a public-facing file destroyed by its own tooling, plus the repair cycle, plus every reader who met the error instead of the project.
 
 **The gate:** sanity-check every fetched file before it is used or pushed: expected first line, expected markers, a size in the sane range. A fetch that fails its check stops the pipeline. It never flows through it.
+
+## AFR-0008: The filing that passed every check except the machine's first line
+
+**What it looks like:** seven bridge jobs carrying a full fix program are written, pushed to the bridge inbox, and verified on origin: the files are listed in the inbox and the remote head matches the reported SHA, character for character. Every verification the system prescribes for a filing passes. The runner rejects all seven at intake. The header line read "BASE: main @ <sha>", pinning the baseline into the field; the runner's parser accepts a plain branch name only. The rejection reports sit in the reports folder for a day, unread, because the verification habit covered the send and never the arrival. Recorded 2026-12-25, in the live system this registry was taken from.
+
+**The cost:** a day of fix-program latency on seven jobs, and a false status ("sent to the runner, landing report owed") carried in memory and repeated to the owner as if it were the state of the work.
+
+**The gate:** a job is not filed until the runner's own receipt for it has been read. Intake rejections are reports, and reports are read on the next check after filing, not when the owner asks. Header fields are written to the consumer's parser spec, never embellished for the human reader; pins and annotations live in the body. AFR-0003 is the cousin: the report that reads better than the work. This one is the mirror image, a brief that read better than it parsed.
