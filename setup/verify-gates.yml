@@ -1,0 +1,52 @@
+# verify-gates.yml: the deterministic half of the merge gates, run by CI.
+# Copy this file to .github/workflows/ in any repository where you want the
+# gates to run on every pull request whether or not a human remembers to.
+# It mirrors the CRLF scan and forbidden-file checks in tools/verify_branch.sh
+# of the Little Brother repository. No model calls, no secrets, shell only.
+name: Verify Gates
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the PR head
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: List changed files
+        id: changed
+        run: |
+          git fetch origin "${{ github.base_ref }}"
+          git diff --name-only "origin/${{ github.base_ref }}...HEAD" > changed.txt
+          cat changed.txt
+
+      - name: Forbidden files in the diff
+        run: |
+          if grep -E '(^|/)(wp-config\.php|\.env[^/]*|[^/]+\.(sql|dump))$' changed.txt; then
+            echo "::error::Forbidden file in this PR (config, env, or database dump)."
+            exit 1
+          fi
+          echo "no forbidden files"
+
+      - name: CRLF scan on changed text files
+        run: |
+          fail=0
+          while IFS= read -r f; do
+            [ -f "$f" ] || continue
+            case "$f" in
+              *.png|*.jpg|*.jpeg|*.gif|*.webp|*.ico|*.pdf|*.zip|*.woff|*.woff2|*.mp3|*.mp4) continue ;;
+            esac
+            if grep -q $'\r' "$f"; then
+              echo "::error::CRLF line endings in: $f (repo standard is LF)"
+              fail=1
+            fi
+          done < changed.txt
+          exit $fail

@@ -74,7 +74,7 @@ You do need one habit: when the agent gets something wrong, correct it once, in 
 - `tools/` — two checking scripts: `verify_branch.sh` (audits a builder's branch before anyone trusts it) and `memory_lint.py` (keeps the memory file within its size budget and scans for secrets that should never be in a file).
 - `modules/` — optional thinking frameworks that load only when their topic comes up: a rationalist lens for decisions, a wealth lens for money, and release discipline for app builders.
 - `packs/` — optional rule sets for a domain, installed only when you say yes: genealogy, app builder, wordpress, vercel, cloudflare.
-- `protocols/` — the nightly review, where the agent folds the day's corrections into its files, and the forget protocol, for removing information completely when you order it.
+- `protocols/` — the nightly review, where the agent folds the day's corrections into its files, the automation layer that carries the discipline between reviews, and the forget protocol, for removing information completely when you order it.
 - `registry/` — the Agent Failure Registry: numbered failure modes of delegated agent work, what each one costs, and the gate that answers it. A living document.
 - `connectors/` — how to wire the agent to your email, calendar, and other services safely: least access first, passwords only in the secure store, a health check before any job depends on one.
 - `RECEIPTS.md` — a dated log of real verification runs from the system this was taken from: what was claimed, how it was checked at the source, and what the check returned. Also the instructions for keeping your own.

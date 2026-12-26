@@ -2,6 +2,16 @@
 
 All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
 
+## [2026.12.26]
+
+### Added
+- `protocols/AUTOMATION.md`: the automation layer. Four automations that carry the system's discipline mechanically: the nightly capture sweep (durable facts and claims captured from the day's work, conflicts flagged and never overwritten), auto-receipts (a watermark watcher that turns landings into verified receipts and speaks only when a check disagrees), gates in CI, and the budget guard. Written from the author's running system, where all four went live on 2026-12-26.
+- `setup/verify-gates.yml`: a starter GitHub Actions workflow that runs the deterministic merge gates (CRLF scan, forbidden files) on every pull request. No model calls, no secrets.
+- Jobs Catalog rows for the capture sweep and the receipts watcher.
+
+### Changed
+- `tools/memory_lint.py`: the budget check now names the largest MEMORY.md sections by bytes when the budget fails, and warns at 90 percent of budget with the same breakdown, so a split can be drafted and approved before the failure is urgent. Self-test still passes.
+
 ## [2026.12.23]
 
 ### Added
