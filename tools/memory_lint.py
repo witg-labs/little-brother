@@ -96,12 +96,32 @@ def scan_secrets(root: Path):
     return failures
 
 
+def section_sizes(memory_md: Path):
+    """Byte size of each '## ' section of MEMORY.md, largest first."""
+    text = memory_md.read_text(encoding="utf-8", errors="strict")
+    sections = []
+    current_name, current_lines = "(preamble)", []
+    for line in text.splitlines(keepends=True):
+        if line.startswith("## "):
+            if current_lines:
+                sections.append((current_name, sum(len(l.encode("utf-8")) for l in current_lines)))
+            current_name, current_lines = line[3:].strip(), [line]
+        else:
+            current_lines.append(line)
+    if current_lines:
+        sections.append((current_name, sum(len(l.encode("utf-8")) for l in current_lines)))
+    return sorted(sections, key=lambda s: -s[1])
+
+
 def check_budget(memory_md: Path, budget_kb: int):
     size = memory_md.stat().st_size
     limit = budget_kb * 1024
     if size > limit:
+        top = "; ".join(f"{name} {n} B" for name, n in section_sizes(memory_md)[:4])
         return [f"{memory_md}: {size} bytes exceeds the {budget_kb} KB budget "
-                f"({limit} bytes). Prune it or split detail into case files."]
+                f"({limit} bytes). Prune it or split detail into case files. "
+                f"Largest sections: {top}. Split the largest section's detail "
+                f"into topic or case files and leave a one-line pointer."]
     return []
 
 
@@ -129,6 +149,12 @@ def lint(root: Path, budget_kb: int):
     memory_md = root / "MEMORY.md"
     if memory_md.is_file():
         failures += check_budget(memory_md, budget_kb)
+        size = memory_md.stat().st_size
+        if size > 0.9 * budget_kb * 1024 and size <= budget_kb * 1024:
+            top = "; ".join(f"{name} {n} B" for name, n in section_sizes(memory_md)[:3])
+            warnings.append(
+                f"{memory_md}: {size} bytes is over 90% of the {budget_kb} KB budget. "
+                f"Largest sections: {top}. A split is coming due; draft it before it fails.")
         warnings += check_fact_hygiene(memory_md)
     else:
         warnings.append(f"{memory_md}: not found (skipping budget and hygiene checks)")
