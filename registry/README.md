@@ -58,6 +58,8 @@ produced a gate that can be stated in one paragraph and enforced.
 ## Citation
 
 The registry is archived with the Little Brother releases on Zenodo.
+Cite all versions (concept DOI, always resolves to the latest):
+[10.5281/zenodo.25650335](https://doi.org/10.5281/zenodo.25650335).
 The current deposit: DOI
 [10.5281/zenodo.25650336](https://doi.org/10.5281/zenodo.25650336)
 (release 2026.12.26, registry complete through AFR-0008).
