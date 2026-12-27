@@ -2,6 +2,11 @@
 
 All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
 
+## [2026.12.27]
+
+### Added
+- `protocols/COMPACTION_DEFENSE.md`: the compaction defense. The chat is disposable and the files are the state: one intake conversation with scoped workbenches beside it, close-out at completion instead of later, pointer briefs instead of narrative summaries, and a fresh-start test for whether the defense is holding. Written from the author's running system, where the rules were adopted on 2026-12-27 after a working day carried entirely through one conversation compacted it.
+
 ## [2026.12.26]
 
 ### Added
