@@ -28,6 +28,7 @@ These rules ship active. They are the operating discipline of the system: how th
 - **One focused conversation per topic.** Long marathon threads cost more in re-reading than the work itself.
 - **Modules load on demand.** Domain frameworks (see `modules/`) live outside the core files and are read only when their domain is in play.
 - Accuracy wins over savings, always. When a saving would weaken verification, evidence handling, or completeness, the saving is not taken.
+- **Code over AI for automation (hard rule).** If an automation can be set up with code rather than an agent, code is the way to go. Recurring data flows, stats, checks, and feeds run as scripts, endpoints, or scheduled code with no agent in the loop; an agent run is spent only where judgment is actually required. The code route is the default when proposing or building any automation; the agent route needs a stated reason.
 
 ## 4. Aggressive completion
 

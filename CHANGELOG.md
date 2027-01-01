@@ -2,6 +2,11 @@
 
 All notable changes to Little Brother are recorded here, the same day they verify live, per `modules/app-builders.md` (Keep a Changelog format; calendar versioning).
 
+## [2027.01.01]
+
+### Added
+- Code-over-AI automation rule in `rules/CORE_RULES.md` section 3 (Token conservation): if an automation can be set up with code rather than an agent, code is the way to go; recurring data flows, stats, checks, and feeds run as scripts, endpoints, or scheduled code with no agent in the loop, and an agent route needs a stated reason. Set by the author's direction the day his blog admin PWA stats feed shipped as a zero-token code endpoint instead of an agent pull.
+
 ## [2026.12.27]
 
 ### Added
